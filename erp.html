@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NMCSC | ERP Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="erp.css">
+    <script src="erp.js" defer></script>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <i class="fas fa-graduation-cap"></i>
+            NMCSCA<span>COLLAGE</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#dashboard">ERP Dashboard</a></li>
+            <li><a href="#academics">Academics</a></li>
+            <li><a href="#research">Research</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="btn btn-outline" onclick="toggleModal('login')">Staff Login</button>
+            <button class="btn btn-primary" onclick="toggleModal('signup')">New Admission</button>
+        </div>
+    </nav>
+
+  <section class="hero-premium" id="home">
+    <div class="hero-overlay"></div>
+    
+    <div class="hero-main-container">
+        <div class="hero-content-modern">
+            <div class="hero-badge animate-fade">
+                <span class="pulse"></span> University Ranking #85
+            </div>
+            <h1 class="hero-title">Architecting <br><span class="text-gradient">Digital Futures</span></h1>
+            <p class="hero-subtitle">A premier institution dedicated to Artificial Intelligence and Global Leadership.</p>
+            <div class="hero-cta">
+                <a href="https://maps.app.goo.gl/3hGJJoMkvbeuNuBw8" target="_blank"><button class="btn-primary-large"><i class="fas fa-location-arrow"></i>Find Us</button></a>
+            </div>
+        </div>
+
+        <div class="hero-slider-container">
+            <div class="slider-wrapper" id="sliderWrapper">
+                <div class="slide"><img src="https://i.postimg.cc/cLX1bfj8/nalanda-collage.jpg" alt="Campus"></div>
+                <div class="slide"><img src="https://i.postimg.cc/DwynL8ZP/Whats-App-Image-2026-04-01-at-2-15-34-PM.jpg" alt="Sport ground"></div>
+                <div class="slide"><img src="https://i.postimg.cc/YC9BjZnL/Whats-App-Image-2026-04-01-at-2-15-35-PM.jpg" alt="Class Room"></div>
+            </div>
+            <div class="slider-nav">
+                <button onclick="prevSlide()"><i class="fas fa-chevron-left"></i></button>
+                <button onclick="nextSlide()"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Departments -->
+    <section id="academics" class="pro-section">
+    <div class="container">
+        <h2 class="section-title">Academic <span>Departments</span></h2>
+        <div class="pro-grid">
+            <div class="pro-card">
+                <div class="card-glow"></div>
+                <div class="pro-icon"><i class="fas fa-laptop-code"></i></div>
+                <h3>Computer Applications</h3>
+                <p>Advanced Web Development, AI Integration, and Software Engineering pathways.</p>
+                <span class="card-link">Explore Program →</span>
+            </div>
+
+            <div class="pro-card">
+                <div class="card-glow"></div>
+                <div class="pro-icon"><i class="fas fa-chart-pie"></i></div>
+                <h3>Commerce & Management</h3>
+                <p>Digital Finance, Strategic Marketing, and Modern Entrepreneurship modules.</p>
+                <span class="card-link">Explore Program →</span>
+            </div>
+
+            <div class="pro-card">
+                <div class="card-glow"></div>
+                <div class="pro-icon"><i class="fas fa-microchip"></i></div>
+                <h3>Skill Development</h3>
+                <p>Industry-ready certifications and specialized Digi-Bus vocational training.</p>
+                <span class="card-link">Explore Program →</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Facilities -->
+    <section id="facilities" class="pro-section alt-bg">
+    <div class="container">
+        <h2 class="section-title">Campus <span>Facilities</span></h2>
+        <div class="pro-grid">
+            <div class="pro-card">
+                <div class="pro-icon"><i class="fas fa-university"></i></div>
+                <h3>Digital Library</h3>
+                <p>Access to 10,000+ e-journals and a vast physical collection of technical resources.</p>
+            </div>
+
+            <div class="pro-card">
+                <div class="pro-icon"><i class="fas fa-terminal"></i></div>
+                <h3>Advanced Labs</h3>
+                <p>High-performance computing labs equipped with the latest software stacks.</p>
+            </div>
+
+            <div class="pro-card">
+                <div class="pro-icon"><i class="fas fa-running"></i></div>
+                <h3>Sports Arena</h3>
+                <p>Comprehensive facilities for Cricket, Athletics, and Indoor professional sports.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="section" id="dashboard">
+        <div class="section-header" style="margin-bottom: 50px; text-align: center;">
+            <h2 style="font-size: 2.5rem;">NMCSCA Student Portal (v4.0)</h2>
+            <p style="color: var(--text-dim);">Centralized management system for academics and attendance.</p>
+        </div>
+
+        <div class="dashboard-grid">
+            <aside class="sidebar">
+                <div class="user-profile" style="text-align: center;">
+                    <div style="width: 80px; height: 80px; background: var(--primary); border-radius: 50%; margin: 0 auto 15px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: 900;">AJ</div>
+                    <h3>Abhay Joshi</h3>
+                    <p style="font-size: 0.8rem; color: var(--text-dim);">B.C.A | 3rd Year</p>
+                </div>
+                <ul class="sidebar-menu">
+                    <li class="active" onclick="switchView('overview')"><i class="fas fa-home"></i> &nbsp; Overview</li>
+                    <li onclick="switchView('schedule')"><i class="fas fa-calendar-alt"></i> &nbsp; Schedule</li>
+                    <li onclick="switchView('finance')"><i class="fas fa-wallet"></i> &nbsp; Finance</li>
+                    <li onclick="switchView('Active Courses')"><i class="fas fa-book"></i> &nbsp; Active Courses</li>
+                </ul>
+            </aside>
+
+            <main class="main-content" id="dashboard-view">
+                <div id="overview-content">
+                    <div class="card-row">
+                        <div class="stat-card">
+                            <p style="color: var(--text-dim);">Attendance</p>
+                            <h2>88.4%</h2>
+                            <div style="height: 4px; background: var(--border); margin-top: 10px; border-radius: 2px;">
+                                <div style="width: 88%; height: 100%; background: var(--accent);"></div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <p style="color: var(--text-dim);">Current CGPA</p>
+                            <h2>3.92 / 4.0</h2>
+                            <p style="font-size: 0.7rem; color: var(--accent);"><i class="fas fa-arrow-up"></i> Top 5% of Class</p>
+                        </div>
+                        <div class="stat-card">
+                            <p style="color: var(--text-dim);">Credits Earned</p>
+                            <h2>124 / 140</h2>
+                        </div>
+                    </div>
+                    <h3 style="margin-top: 40px;">Academic Performance</h3>
+                    <div style="background: var(--glass); padding: 30px; border-radius: 15px; margin-top: 20px;">
+                        <canvas id="gradesChart"></canvas>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </section>
+    
+    
+
+    <div class="modal-overlay" id="modal">
+        <div class="auth-card">
+            <button onclick="toggleModal()" style="position: absolute; right: 25px; top: 25px; background: none; border: none; color: gray; cursor: pointer; font-size: 1.5rem;">&times;</button>
+            <h2 id="modal-title">Admission Portal</h2>
+            <p id="modal-desc" style="color: var(--text-dim); margin-bottom: 30px;">Start Your Journey at Nalanda B.C.A Collage.</p>
+            
+            <form id="admissionForm" onsubmit="handleForm(event)">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="formName" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="email@example.com" required>
+                </div>
+                <div class="form-group" id="extraField">
+                    <label>Preferred Program</label>
+                    <select style="width: 100%; padding: 14px; background: var(--bg); border: 1px solid var(--border); border-radius: 10px; color: rgba(255, 255, 255, 0.448);">
+                        <option>Select A Program</option>
+                        <option>B.C.A</option>
+                        <option>B.C.S</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 15px;">Submit Application</button>
+            </form>
+        </div>
+    </div>
+    <!-- Contact -->
+    <section id="contact" class="contact-modern">
+    <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-grid-compact">
+            <div class="contact-card-small">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Location</h3>
+                <p>First floor, Jalgaon Rd, N 11, Cidco, Chhatrapati Sambhajinagar</p>
+            </div>
+
+            <div class="contact-card-small">
+                <i class="fas fa-phone-alt"></i>
+                <h3>Call Us</h3>
+                <p>0240-2390238<br>+91 98765 43210</p>
+            </div>
+
+            <div class="contact-card-small">
+                <i class="fas fa-envelope"></i>
+                <h3>Email</h3>
+                <p>info@nalandabca-college.edu.in</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- footer -->
+<footer class="sleek-footer">
+    <div class="footer-content">
+        <div class="footer-logo">
+            <i class="fas fa-graduation-cap"></i> NMCSCA<span>COLLAGE</span>
+        </div>
+        <p class="footer-tagline">Architecting Digital Futures Since 2026</p>
+        
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#dashboard">ERP Portal</a>
+            <a href="#departments">Academics</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-bottom-line">
+            <p>&copy; 2026 Nalanda B.C.A College. All Rights Reserved. | Chh. Sambhajinagar</p>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
